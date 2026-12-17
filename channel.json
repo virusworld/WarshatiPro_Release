@@ -1,0 +1,11 @@
+{
+  "product": "WarshatiPro",
+  "channel": "stable",
+  "repository": "virusworld/WarshatiPro_Release",
+  "assets": [
+    "warshatipro_windows_amd64.exe",
+    "warshatipro_linux_amd64",
+    "warshatipro_linux_arm64",
+    "SHA256SUMS.txt"
+  ]
+}
